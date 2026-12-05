@@ -99,6 +99,7 @@ function App() {
   return (
     <div className="todo-container">
       <h1>Todo Application</h1>
+      <h2>TODO</h2>
       {error && <p className="error-banner">{error}</p>}
 
       <form className="input-area" onSubmit={handlesubmit}>
@@ -171,7 +172,7 @@ function App() {
                   className="danger"
                   onClick={() => handleDelete(data._id)}
                 >
-                  Delete
+                  remove
                 </button>
               </div>
             </div>
