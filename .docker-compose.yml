@@ -1,0 +1,31 @@
+version : "3.8"
+
+services:
+
+  backend:
+    build: ./backend
+    ports:
+      - "3001:3001"
+    container_name: node_backend
+    restart: always
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    container_name: react_frontend
+    restart: always
+
+
+
+    volumes:
+      - app-data:/app/logs
+    networks:
+      - app-net
+
+
+volumes:
+  app-data:
+networks:
+  app-net:
+    driver: bridge

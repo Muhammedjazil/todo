@@ -1,0 +1,129 @@
+.todo-container {
+  max-width: 640px;
+  width: 100%;
+  margin: 40px auto;
+  padding: 24px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.todo-container h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.error-banner {
+  background: rgba(220, 38, 38, 0.12);
+  color: #ef4444;
+  border: 1px solid rgba(220, 38, 38, 0.3);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.input-area,
+.update-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.input-area input,
+.update-area input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  font-size: 0.95rem;
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 0.2s, opacity 0.2s;
+}
+
+button:hover {
+  border-color: var(--accent-border);
+}
+
+button.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+button.secondary {
+  background: transparent;
+}
+
+button.danger {
+  background: rgba(220, 38, 38, 0.12);
+  color: #ef4444;
+}
+
+button.status-complete {
+  background: rgba(22, 163, 74, 0.15);
+  color: #22c55e;
+}
+
+button.status-pending {
+  background: rgba(234, 179, 8, 0.15);
+  color: #eab308;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--social-bg);
+}
+
+.todo-item span {
+  flex: 1;
+  word-break: break-word;
+  color: var(--text-h);
+}
+
+.todo-item span.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 24px;
+  color: var(--text);
+}
